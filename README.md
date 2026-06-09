@@ -1,1 +1,2 @@
-# loja-de-roupas-front
+# frontend_store
+Projeto de refatoração de código loja.
